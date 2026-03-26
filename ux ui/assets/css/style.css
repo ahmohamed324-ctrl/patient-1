@@ -1,0 +1,80 @@
+/* Horus Medical Reservation - Base Styles */
+
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, sans-serif; margin: 0; padding: 0; line-height: 1.5; color: #333; }
+a { color: #2563eb; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.site-header {
+  background: #fff; border-bottom: 1px solid #e5e7eb; padding: 0.75rem 1.5rem;
+}
+.header-inner { display: flex; align-items: center; gap: 1.5rem; max-width: 1200px; margin: 0 auto; flex-wrap: wrap; }
+.logo { font-weight: 700; font-size: 1.25rem; color: #1e40af; display: flex; align-items: center; gap: 0.5rem; }
+.header-search { flex: 1; min-width: 200px; }
+.header-search input { width: 100%; padding: 0.5rem 1rem; border: 1px solid #d1d5db; border-radius: 0.5rem; }
+.main-nav { display: flex; align-items: center; gap: 1rem; }
+.user-info { font-size: 0.875rem; color: #6b7280; }
+.user-id { margin-left: 0.5rem; }
+
+.main-content { max-width: 1200px; margin: 0 auto; padding: 1.5rem; }
+
+.btn { display: inline-block; padding: 0.5rem 1rem; border-radius: 0.5rem; font-weight: 500; cursor: pointer; border: none; }
+.btn-primary { background: #2563eb; color: #fff; }
+.btn-primary:hover { background: #1d4ed8; }
+.btn-secondary { background: #e5e7eb; color: #374151; }
+
+.alert { padding: 1rem; border-radius: 0.5rem; margin-bottom: 1rem; }
+.alert-error { background: #fef2f2; color: #991b1b; }
+.alert-success { background: #f0fdf4; color: #166534; }
+
+/* Login */
+.login-page { display: grid; grid-template-columns: 1fr 1fr; min-height: 80vh; }
+.login-panel { padding: 2rem; display: flex; flex-direction: column; justify-content: center; }
+.login-panel.promo { background: #1e3a5f; color: #fff; }
+.login-panel.form-panel { max-width: 400px; margin: 0 auto; }
+.login-tabs { display: flex; gap: 0.5rem; margin-bottom: 1.5rem; }
+.login-tabs .tab { padding: 0.5rem; color: #6b7280; }
+.login-tabs .tab.active { color: #2563eb; border-bottom: 2px solid #2563eb; }
+.form-group { margin-bottom: 1rem; }
+.form-group label { display: block; margin-bottom: 0.25rem; }
+.form-group input { width: 100%; padding: 0.5rem; border: 1px solid #d1d5db; border-radius: 0.25rem; }
+
+/* Dashboard */
+.welcome-banner { background: #2563eb; color: #fff; padding: 2rem; border-radius: 0.5rem; margin-bottom: 2rem; }
+.feature-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+.feature-card { padding: 1.5rem; background: #fff; border: 1px solid #e5e7eb; border-radius: 0.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1rem; }
+.card { padding: 1.5rem; border: 1px solid #e5e7eb; border-radius: 0.5rem; }
+.doctor-card .rating { color: #f59e0b; }
+.doctor-card .fee { font-weight: 600; }
+
+/* Booking */
+.booking-page { display: grid; grid-template-columns: 1fr 350px; gap: 2rem; }
+.booking-summary { position: sticky; top: 1rem; height: fit-content; }
+.slot-btn { padding: 0.5rem 1rem; margin: 0.25rem; border: 1px solid #d1d5db; border-radius: 0.25rem; cursor: pointer; background: #fff; }
+.slot-btn:hover, .slot-btn.selected { background: #2563eb; color: #fff; border-color: #2563eb; }
+
+/* Success */
+.success-page { text-align: center; padding: 2rem; }
+.success-icon { width: 80px; height: 80px; border-radius: 50%; background: #2563eb; color: #fff; font-size: 2.5rem; line-height: 80px; margin: 0 auto 1rem; }
+.appointment-summary-card { text-align: left; max-width: 400px; margin: 1.5rem auto; padding: 1.5rem; border: 1px solid #e5e7eb; border-radius: 0.5rem; }
+.success-actions { display: flex; gap: 1rem; justify-content: center; margin-top: 1.5rem; }
+
+/* Admin */
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+.stat-card { padding: 1rem; background: #f3f4f6; border-radius: 0.5rem; text-align: center; }
+.stat-value { font-size: 1.5rem; font-weight: 700; display: block; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 0.5rem; border: 1px solid #e5e7eb; text-align: left; }
+.status.scheduled { color: #2563eb; }
+.status.completed { color: #059669; }
+.status.cancelled { color: #dc2626; }
+.role-badge { padding: 0.25rem 0.5rem; border-radius: 0.25rem; font-size: 0.75rem; }
+
+.site-footer { margin-top: 3rem; padding: 1.5rem; border-top: 1px solid #e5e7eb; text-align: center; color: #6b7280; font-size: 0.875rem; }
+.footer-links { display: flex; gap: 1rem; justify-content: center; margin: 0.5rem 0; }
+
+@media (max-width: 768px) {
+  .login-page { grid-template-columns: 1fr; }
+  .booking-page { grid-template-columns: 1fr; }
+}

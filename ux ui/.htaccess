@@ -1,0 +1,8 @@
+# Horus - Root .htaccess
+# Use if document root points to this folder
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+    DirectoryIndex index.php
+</IfModule>
